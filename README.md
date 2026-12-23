@@ -1,6 +1,6 @@
-# Week 3 Assignment - CRUD Todo API
+# Week 3 & Week 4 Assignment - CRUD Todo API
 
-Express.js CRUD API for managing todos built for BeTechified Backend Engineering Week 3.
+Express.js CRUD API for managing todos (with CORS enabled and Render deployment support) built for BeTechified Backend Engineering.
 
 ## Setup
 
